@@ -1,5 +1,5 @@
 === Selective Proxy & HTTP Logger ===
-Contributors: arvin
+Contributors: Arvin Loripour
 Tags: proxy, http api, logging, curl
 Requires at least: 6.0
 Requires PHP: 7.4
